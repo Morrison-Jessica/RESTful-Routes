@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@jworkman-fs/asl": "^1.2.43"
+  }
+}

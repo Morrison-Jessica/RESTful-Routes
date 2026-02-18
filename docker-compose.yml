@@ -1,0 +1,13 @@
+services:
+  contacts-api:
+    image: node:18
+    container_name: contacts-api
+    working_dir: /app
+    volumes:
+      - .:/app
+      - /app/node_modules
+    ports:
+      - "8080:8080"
+    command: npm start
+
+
