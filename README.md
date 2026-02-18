@@ -17,6 +17,14 @@ The project is containerized using Docker for easy setup and consistent environm
 
 ---
 
+## Implementation Notes
+
+- Implemented filtering, sorting, and pagination using public exports from `@jworkman-fs/asl` (`ContactModel`, `filterContacts`, `sortContacts`, and `Pager`).
+- Followed the assignment-required request flow for the contacts resource: Filtering -> Sorting -> Pagination.
+- Reviewed the package's included test expectations to confirm route and response compatibility with assignment checks.
+
+---
+
 ### Prerequisites
 
 - [Docker](https://www.docker.com/get-started)
@@ -32,7 +40,7 @@ The project is containerized using Docker for easy setup and consistent environm
 npm start
 ```
 -The API will run on:
-[contacts-api](http://localhost:8080)
+[contacts-api](http://localhost:8080/contacts)
 
 ---
 
