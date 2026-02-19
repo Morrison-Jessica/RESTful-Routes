@@ -69,27 +69,10 @@ docker compose exec contacts-api wdv-cli asl contacts-book setup:tests
 docker compose exec contacts-api npx jest
 ```
 
-### Results Summary
-- `GET /v1/contacts` -> 200 (default 10 results)
-- `GET /v1/contacts?sort=nope&direction=asc` -> 400
-- `GET /v1/contacts?page=9999&limit=10` -> 416
-- `GET /v1/contacts/11` -> 200
-- `GET /v1/contacts/abc` -> 400
-- `GET /v1/contacts/99999` -> 404
-- `POST /v1/contacts` (valid JSON) -> 303 + `Location`
-- `POST /v1/contacts` (invalid JSON) -> 400
-- `POST /v1/contacts` (duplicate email) -> 400
-- `PUT /v1/contacts/:id` (valid) -> 303 + `Location`
-- `PUT /v1/contacts/abc` -> 400
-- `PUT /v1/contacts/99999` -> 404
-- `DELETE /v1/contacts/:id` (existing) -> 303 + `Location: /v1/contacts`
-- `DELETE /v1/contacts/abc` -> 400
-- `DELETE /v1/contacts/99999` -> 404
-
-### contacts.test.js Compatibility Checks
-- Sorting ID expectations: PASS
-- Filtering ID expectations: PASS
-- Pagination length checks (`limit=5`, `limit=7`): PASS
+### Test Output Summary
+- `PASS ./contacts.test.js`
+- `Test Suites: 1 passed, 1 total`
+- `Tests: 14 passed, 14 total`
 
 ---
 
