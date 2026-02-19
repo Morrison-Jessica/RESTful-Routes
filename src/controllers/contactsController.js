@@ -129,7 +129,7 @@ function checkUniqueEmailForUpdate(id, contact) {
     return;
   }
 
-  // Checks for duplicates - excluds current contact id
+  // Checks for duplicates - excludes current contact id
   const hasDuplicate = ContactModel
     .index()
     .some((existing) => existing.email === contact.email && existing.id !== Number(id));
