@@ -20,8 +20,8 @@ The project is containerized using Docker for easy setup and consistent environm
 ## Implementation Notes
 
 - Implemented filtering, sorting, and pagination using public exports from `@jworkman-fs/asl` (`ContactModel`, `filterContacts`, `sortContacts`, and `Pager`).
-- Followed the assignment-required request flow for the contacts resource: Filtering -> Sorting -> Pagination.
-- Reviewed the package's included test expectations to confirm route and response compatibility with assignment checks.
+- Followed the required request flow for the contacts resource: Filtering -> Sorting -> Pagination.
+- Reviewed the package's included test expectations to confirm route and response compatibility.
 
 ---
 
@@ -45,7 +45,7 @@ npm start
 ---
 
 ### Testing
-- Copy the assignment test script into this project:
+- Copy the test script into this project:
 ```bash
 docker compose exec contacts-api wdv-cli asl contacts-book setup:tests
 ```
